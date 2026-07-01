@@ -1,0 +1,1 @@
+# cleanclip-clipboard-manager
